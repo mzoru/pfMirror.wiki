@@ -101,5 +101,5 @@ flowchart LR
 
 - **Décisions internes** : prises lors des points d'équipe, par consensus.
 - **Décisions qui touchent au besoin ou au périmètre** : soumises au référent par Mattias, via Teams ou en réunion.
-- **Traçabilité** : chaque décision est inscrite dans la page *Journal des décisions* du Wiki, avec sa date, son contenu et la personne qui l'a validée.
+- **Traçabilité** : chaque décision est inscrite dans une Issue du repo GitHub.
 - **Validation du cahier des charges** : relecture interne, envoi au référent, réunion de validation, intégration des corrections, puis version finale marquée comme validée dans le Wiki.
